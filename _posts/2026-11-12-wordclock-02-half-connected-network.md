@@ -89,7 +89,7 @@ Build passed at 62.7% RAM / 69.8% flash, `firmware.bin` around 733 KB — plenty
 - **Shield the rest of the codebase from a provider change.** One mapping layer meant the layouts, EEPROM and display logic did not move at all.
 - **Struct-dump configuration: append only.** If that is not written down, someone — probably future you — will insert a field.
 
-*Next: HTTPS works, the handshake succeeds, and 30 KB of heap is not enough — fitting TLS and gzip together.*
+*To be continued in the next part.*
 
 </div>
 
@@ -217,6 +217,6 @@ TLS connected to xxxxxx.re.qweatherapi.com in 544 ms
 - **改数据源时，把差异挡在最外层。** 用一层映射把新 API 的语义翻译回旧的分组，下游（显示、布局、EEPROM）完全不用动，回归面积极小。
 - **结构体 dump 型配置，只许末尾追加。** 这条规则不进文档，迟早会有人（包括未来的自己）踩。
 
-*下一篇：换到 HTTPS，握手成功了，紧接着 30 KB 的堆不够用——TLS 和 gzip 怎么挤进同一块内存。*
+*未完，见下篇。*
 
 </div>

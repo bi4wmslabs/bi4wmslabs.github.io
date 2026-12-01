@@ -96,7 +96,7 @@ Then make OTA the only upgrade path for daily use; keep serial flashing for reco
 - **"It flashed" and "the config is still there" are different facts.** `--erase-all` is convenient during development and catastrophic during delivery.
 - Log lines earn their keep when each one answers a yes/no question: is `Weather updated` there? What is `heap`? Which `slot`?
 
-*Next: the log says connected, yet not a single byte comes back — how a successful handshake lies.*
+*To be continued in the next part.*
 
 </div>
 
@@ -209,6 +209,6 @@ Weather updated: 10 degC, condition group 801 (slot 0)
 - **“能烧进去”和“配置还在”是两件事**。带 `--erase-all` 的脚本在开发期很方便（保证干净），在交付期就是灾难。默认把 OTA 作为唯一升级路径，串口只用于首次烧录。
 - 日志的价值不在“打印得多”，而在**每一行都能回答一个是非题**：`Weather updated` 在不在？`heap` 是多少？`slot` 是几？
 
-*下一篇：日志说连上了，可一个字节都等不回来——握手的成功是怎么骗人的。*
+*未完，见下篇。*
 
 </div>

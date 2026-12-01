@@ -85,7 +85,7 @@ The heap figure in that line is a snapshot taken *during* the handshake. After t
 - **Degradation paths beat "just barely fits".** Grace period, watchdog self-protection, skip-this-boot: the worst case becomes two dark rows instead of a reboot loop.
 - **Never use total free heap to decide whether an allocation will succeed.** Total, largest block, fragmentation: three different facts. Log both `heap` and `block`.
 
-*Next: stable at last, but temperature only moves in 5 °C steps — one degree needs one more row.*
+*To be continued in the next part.*
 
 </div>
 
@@ -261,6 +261,6 @@ Weather: 748 bytes gzip -> 5654 bytes JSON in 4 ms (heap 12496, block 4504)
 - **降级路径比“刚好够用”更可靠。** 20 秒宽限、看门狗自保、跳过本次请求，这些“退让”让设备最坏情况下只是少显示天气，而不是反复重启。
 - **不要用 `getFreeHeap()` 判断能不能 malloc。** 堆的总量、最大连续块、碎片率是三件事。日志里同时打印 `heap` 和 `block`，一眼就能分清是“真的没内存”还是“内存被切碎了”。
 
-*下一篇：设备稳定了，温度却只有 5℃ 台阶——为了 1℃，得回硬件再要一行字。*
+*未完，见下篇。*
 
 </div>

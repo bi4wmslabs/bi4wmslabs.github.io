@@ -77,7 +77,7 @@ The converted silkscreen was verified geometrically instead of visually: every g
 - **Make the invisible measurable.** You cannot see whether a converted glyph is centred, so measure the bounding box; layout changes have a large blast radius, so run the preview across boundary values. Two small scripts replaced a lot of guesswork.
 - **List the incidental fixes separately.** "Overcast shown as cloudy" and "all rain is heavy" are semantic bugs that look like a bad data source to the user.
 
-*Next: everything works, but configuration takes four steps — cutting it down to one city name.*
+*To be continued in the next part.*
 
 </div>
 
@@ -211,6 +211,6 @@ row9: · · 三 · · · · · · · 度
 - **把“看不见的东西”变成可验证的。** 文字转曲后无法用肉眼判断是否居中，所以用包围盒算；布局改动的影响面很大，所以用预览工具跑遍边界值。两个脚本加起来不到 200 行，省下的返工远不止这些。
 - **顺手修的小 bug 值得单独列出。** 阴天显示多云、雨不分大小，都是“数据对了但语义错”的问题，不修的话用户会以为是天气源不准。
 
-*下一篇：功能都齐了，配置却要走四步——把它砍到「只填一个城市」。*
+*未完，见下篇。*
 
 </div>

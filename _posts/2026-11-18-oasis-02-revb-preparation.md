@@ -100,7 +100,9 @@ I received the email notification that the boards had been assembled and shipped
 
 ![JLCPCB shipping notification email](/assets/images/oasis/02-jlcpcb-ship.png)
 
-Now I just wait for the boards so I can debug them. The next post will be the full debugging process after getting the boards—from unboxing, flashing, failing to connect to the host software, all the way into the firmware source code. The ending isn't written yet; the troubleshooting is still ongoing.
+Now I just wait for the boards so I can debug them.
+
+*To be continued in the next part.*
 
 </div>
 
@@ -190,6 +192,8 @@ ADC7606C-18 这个芯片也太贵了，300 多。想办法从 ADI 申请了样�
 
 ![JLCPCB 发货通知邮件](/assets/images/oasis/02-jlcpcb-ship.png)
 
-坐等电路板调试。下一篇就是拿到板子之后的完整调试过程——从开箱、烧录、连不上上位机，一路查到固件源码里，结局目前还没写完，排查仍在进行中。
+坐等电路板调试。
+
+*未完，见下篇。*
 
 </div>

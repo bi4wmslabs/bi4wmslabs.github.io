@@ -187,15 +187,7 @@ This makes it especially suitable for anyone looking to build **compact, clean, 
 
 ---
 
-## What’s Next?
-
-In the next article, we’ll dive deep into the **hardware design details** of this board, including:
-
-* Schematic analysis
-* Component selection
-* PCB layout design
-
-Stay tuned!
+*To be continued in the next part.*
 
 </div>
 
@@ -371,14 +363,6 @@ Stay tuned!
 
 ---
 
-## 后续内容
-
-下一篇文章，我们将深入这块板的 **硬件设计细节**，包括：
-
-* 原理图分析
-* 器件选型
-* PCB 布局设计
-
-敬请期待！
+*未完，见下篇。*
 
 </div>

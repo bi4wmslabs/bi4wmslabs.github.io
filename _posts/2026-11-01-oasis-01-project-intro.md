@@ -63,7 +63,9 @@ As it turned out, I ran into trouble soldering the ESP32-S3 chip, and both the c
 
 Hand soldering a QFN-packaged ESP32-S3 is genuinely difficult—the pads are on the underside of the chip, and without a hot air gun and stencil it's hard to ensure every solder joint is reliable. The lesson from this step: either use a stencil and hot air gun, or just hand it off to an assembly house.
 
-So I'm planning to start over—the next version has to get the ESP32-S3 chip soldered properly. Since hand soldering is difficult, I'll find a professional assembly service—and that's the start of the story in Part 2.
+So I'm planning to start over—the next version has to get the ESP32-S3 chip soldered properly. Since hand soldering is difficult, I'll find a professional assembly service.
+
+*To be continued in the next part.*
 
 </div>
 
@@ -116,6 +118,8 @@ OASIS 的全称是 *Open Acquisition System for IEPE Sensors*，即「面向 IEP
 
 手工焊接 QFN 封装的 ESP32-S3 确实有难度——焊盘在芯片底部，没有热风枪和钢网很难保证每个焊点都可靠。这一步的教训是：要么上钢网和热风枪，要么直接交给贴片厂。
 
-所以准备重新来，下一版必须把 ESP32-S3 这个芯片焊接好。手工焊接有困难，那就找专业贴片——这也是第二篇故事的开始。
+所以准备重新来，下一版必须把 ESP32-S3 这个芯片焊接好。手工焊接有困难，那就找专业贴片。
+
+*未完，见下篇。*
 
 </div>

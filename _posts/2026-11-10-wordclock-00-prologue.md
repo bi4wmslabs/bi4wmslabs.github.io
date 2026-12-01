@@ -82,7 +82,7 @@ Each article follows the same structure: **symptom → investigation → root ca
 
 Looking back, the whole series started from one small idea: **don't let characters on the printed film stay dark forever**. Hardware, firmware, glyphs, font conversion, the network stack, i18n — all of it was pulled along by that single thought. The open-source project laid the foundation, the blank cells supplied the motive, and the rest was solving problems one article at a time.
 
-*Next: time and weekday were perfect, weather and temperature were black — starting with “is the panel broken?”.*
+*To be continued in the next part.*
 
 </div>
 
@@ -161,6 +161,6 @@ Looking back, the whole series started from one small idea: **don't let characte
 
 回头看，这一系列工作的起点其实是一个很小的念头：**不要让丝印板上的字常年黑着**。硬件、固件、字模、字体转换、网络栈、i18n，全都是被这一个念头牵着走的。开源项目给了地基，空白格给了动机，剩下的就是一篇一篇把问题解决掉。
 
-*下一篇：时间、星期全对，天气和温度两行却一个灯都不亮——先从「是不是灯板坏了」查起。*
+*未完，见下篇。*
 
 </div>

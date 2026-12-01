@@ -115,8 +115,7 @@ Most components are here. Routing follows the pre-planned regional divisions—e
 ### Complete Design Materials
 Reference: [https://github.com/bi4wms/SimpleFOC](https://github.com/bi4wms/SimpleFOC)
 
-**Next Article Preview**:  
-In the next article, we will explain in detail how to quickly set up the SimpleFOC software and hardware environment (specifically for this integrated board).
+*To be continued in the next part.*
 
 </div>
 
@@ -220,7 +219,6 @@ MCU + 驱动 + 电源 + 磁编码器 + USB 转串口
 ### 完整设计资料
 参考资料：[https://github.com/bi4wms/SimpleFOC](https://github.com/bi4wms/SimpleFOC)
 
-**下篇预告**：  
-下一篇文章将详细讲解如何快速搭建 SimpleFOC 软硬件环境（专门针对这块一体板）。
+*未完，见下篇。*
 
 </div>

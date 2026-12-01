@@ -108,7 +108,7 @@ Weather updated: 10 degC, condition group 801 (slot 0)
 - **Never keep two large buffers alive in the same heap.** Read → disconnect → inflate → parse lowers the peak from 12+6 KB to max(12, 6) KB.
 - **A PC unit test is the cheapest verification there is.** Five cases took ten minutes, and the byte-exact `cmp` catches the nastiest class of bug: "it inflates, but the data is wrong".
 
-*Next: features are complete and the device stops booting, leaving one line on serial: wdt reset.*
+*To be continued in the next part.*
 
 </div>
 
@@ -259,6 +259,6 @@ Weather updated: 10 degC, condition group 801 (slot 0)
 - **同一块堆里不要同时放两份大缓冲。** “读完 → 断连 → 解压 → 解析”这个顺序，把峰值从 12+6 KB 压到 max(12, 6) KB。
 - **PC 上做单元测试是最便宜的验证。** 解压这种纯函数，在 PC 上跑 5 个用例只要十分钟，比烧录、接串口、看日志快一个数量级；字节级 `cmp` 还能抓到“解压能跑但数据错了”这种最难查的问题。
 
-*下一篇：功能齐了，设备却在开机阶段翻车，串口只剩一行 wdt reset。*
+*未完，见下篇。*
 
 </div>

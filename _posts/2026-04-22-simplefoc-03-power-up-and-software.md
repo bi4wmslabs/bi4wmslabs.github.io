@@ -122,7 +122,7 @@ For a complete list of interaction commands and detailed usage instructions, ple
 
 ---
 
-**Next Article:** We will analyze and explain the specific SimpleFOC example code in detail.
+*To be continued in the next part.*
 
 </div>
 
@@ -233,6 +233,6 @@ https://raw.githubusercontent.com/bi4wms/SimpleFOC/refs/heads/main/bi4wmsFOC.ino
 
 ---
 
-**下篇文章：** 我们将详细分析并讲解具体的 SimpleFOC 示例代码。
+*未完，见下篇。*
 
 </div>

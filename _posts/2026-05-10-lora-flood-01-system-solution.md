@@ -66,7 +66,7 @@ The platform adopts a **LoRa Gateway + PC Platform** solution. The LoRa gateway 
 
 ---
 
-**Next Article**: Schematic design – stay tuned!
+*To be continued in the next part.*
 
 ---
 
@@ -125,7 +125,7 @@ The platform adopts a **LoRa Gateway + PC Platform** solution. The LoRa gateway 
 
 ---
 
-**下一篇**：原理图设计，敬请期待！
+*未完，见下篇。*
 
 ---
 
