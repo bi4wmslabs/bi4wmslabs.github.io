@@ -38,28 +38,6 @@ permalink: /
   </div>
 </section>
 
-<section class="bi-section bi-shop-section">
-  <div class="bi-section-heading">
-    <div><p class="bi-eyebrow">DESIGN FILES & PHYSICAL HARDWARE</p><h2>Hardware shop</h2></div>
-    <a href="{{ '/shop/' | relative_url }}">Visit shop →</a>
-  </div>
-  <div class="bi-card-grid bi-card-grid-lead">
-    {% comment %}
-      与上方 Featured projects 同样的置顶规则：pinned: true 的商品优先，
-      其余商品保持 collection 默认顺序（文件名升序）不变。
-    {% endcomment %}
-    {% assign all_featured_products = site.products | where: "featured", true %}
-    {% assign pinned_products = all_featured_products | where: "pinned", true %}
-    {% assign other_products = "" | split: "," %}
-    {% for item in all_featured_products %}{% unless item.pinned %}{% assign other_products = other_products | push: item %}{% endunless %}{% endfor %}
-    {% assign featured_products = pinned_products | concat: other_products %}
-    {% for item in featured_products limit: 3 %}
-      {% include product-card.html item=item %}
-    {% endfor %}
-  </div>
-  <p class="bi-small-note">Purchases are completed through the linked checkout provider. This site does not collect or store payment details.</p>
-</section>
-
 <!-- Engineering notes：标题/摘要已接入双语。
      规则：仅当文章 front matter 里有 title_zh / excerpt_zh 时才输出 data-zh，
      没有中文译文的文章保持纯英文，切换时不会被清空。
@@ -91,6 +69,30 @@ permalink: /
     <a href="{{ '/notes/#lora' | relative_url }}" data-zh="LoRa 水浸传感器">LoRa flood sensor</a>
     <a href="{{ '/notes/#standalone' | relative_url }}" data-zh="其他实践">Other builds</a>
   </div>
+</section>
+
+<!-- Hardware shop：按版面需求放在 Engineering notes 之后，作为主页最后一个内容板块；
+     末尾的 bi-about-strip 是收尾 CTA，不属于内容板块。 -->
+<section class="bi-section bi-shop-section">
+  <div class="bi-section-heading">
+    <div><p class="bi-eyebrow">DESIGN FILES & PHYSICAL HARDWARE</p><h2>Hardware shop</h2></div>
+    <a href="{{ '/shop/' | relative_url }}">Visit shop →</a>
+  </div>
+  <div class="bi-card-grid bi-card-grid-lead">
+    {% comment %}
+      与 Featured projects 同样的置顶规则：pinned: true 的商品优先，
+      其余商品保持 collection 默认顺序（文件名升序）不变。
+    {% endcomment %}
+    {% assign all_featured_products = site.products | where: "featured", true %}
+    {% assign pinned_products = all_featured_products | where: "pinned", true %}
+    {% assign other_products = "" | split: "," %}
+    {% for item in all_featured_products %}{% unless item.pinned %}{% assign other_products = other_products | push: item %}{% endunless %}{% endfor %}
+    {% assign featured_products = pinned_products | concat: other_products %}
+    {% for item in featured_products limit: 3 %}
+      {% include product-card.html item=item %}
+    {% endfor %}
+  </div>
+  <p class="bi-small-note">Purchases are completed through the linked checkout provider. This site does not collect or store payment details.</p>
 </section>
 
 <section class="bi-about-strip">
