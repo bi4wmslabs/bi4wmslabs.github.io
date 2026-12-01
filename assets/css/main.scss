@@ -52,6 +52,8 @@ body { background: var(--bi-paper); }
 /* OCTET 上位机截图是 2:1 横图，卡片图位为 4:3：完整显示并补同色深底，
    避免 object-fit: cover 把左上角 OCTET 标识和左侧设备信息栏裁掉。 */
 .bi-card-image[src*="octet"] { object-fit: contain; background: #1a1d22; }
+/* OASIS 上电照片同样是横图：完整显示，避免裁掉 8 路端子与板名丝印。 */
+.bi-card-image[src*="oasis"] { object-fit: contain; background: #1a1d22; }
 .bi-card-image-link { display: block; text-decoration: none !important; }
 .bi-card-image, .bi-card-placeholder { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block; }
 .bi-card-placeholder, .bi-product-placeholder { background: linear-gradient(135deg, #e9edf2, #d8dee7); color: #202733; display: flex; flex-direction: column; align-items: flex-start; justify-content: space-between; padding: 1.2rem; box-sizing: border-box; }
