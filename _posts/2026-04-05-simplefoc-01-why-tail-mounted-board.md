@@ -40,17 +40,17 @@ This is a record of my journey learning **SimpleFOC**, aimed at helping beginner
 ## Final Result Preview
 
 * Mounted on a **4010 brushless motor**
- <img width="865" height="417" alt="image" src="https://github.com/user-attachments/assets/910bd015-2a9b-43ad-90d2-f90838f4ee7e" />
+ <img width="865" height="417" alt="image" src="/assets/images/external/simplefoc-01-why-tail-mounted-board-910bd015.png" />
 
 
 * Mounted on a **2204 brushless motor**
- <img width="865" height="314" alt="image" src="https://github.com/user-attachments/assets/4f2d9b40-72d5-4333-b6d0-72097d29928a" />
+ <img width="865" height="314" alt="image" src="/assets/images/external/simplefoc-01-why-tail-mounted-board-4f2d9b40.png" />
 
 
 * Control demo **video**
 
 
- [![Demo Video](https://img.youtube.com/vi/-CYr3gOOTzE/0.jpg)](https://youtube.com/shorts/-CYr3gOOTzE)
+ [![Demo Video](/assets/images/external/youtube--CYr3gOOTzE.jpg)](https://youtube.com/shorts/-CYr3gOOTzE)
 
 ---
 
@@ -216,17 +216,17 @@ This makes it especially suitable for anyone looking to build **compact, clean, 
 ## 最终效果预览
 
 * 安装在 **4010 无刷电机** 上
- <img width="865" height="417" alt="image" src="https://github.com/user-attachments/assets/910bd015-2a9b-43ad-90d2-f90838f4ee7e" />
+ <img width="865" height="417" alt="image" src="/assets/images/external/simplefoc-01-why-tail-mounted-board-910bd015.png" />
 
 
 * 安装在 **2204 无刷电机** 上
- <img width="865" height="314" alt="image" src="https://github.com/user-attachments/assets/4f2d9b40-72d5-4333-b6d0-72097d29928a" />
+ <img width="865" height="314" alt="image" src="/assets/images/external/simplefoc-01-why-tail-mounted-board-4f2d9b40.png" />
 
 
 * 控制演示 **视频**
 
 
- [![演示视频](https://img.youtube.com/vi/-CYr3gOOTzE/0.jpg)](https://youtube.com/shorts/-CYr3gOOTzE)
+ [![演示视频](/assets/images/external/youtube--CYr3gOOTzE.jpg)](https://youtube.com/shorts/-CYr3gOOTzE)
 
 ---
 

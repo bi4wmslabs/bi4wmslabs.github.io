@@ -28,16 +28,16 @@ series_total: 3
 
 We are using an **existing enclosure** for a **shell-fit PCBA design**.
 
-<img width="865" height="865" alt="image" src="https://github.com/user-attachments/assets/7fd44c42-342c-415a-82e0-c59b88a45fc5" />
+<img width="865" height="865" alt="image" src="/assets/images/external/lora-flood-03-pcb-placement-7fd44c42.png" />
 
-<img width="865" height="865" alt="image" src="https://github.com/user-attachments/assets/2792f5b1-dbf3-45db-8062-b95e570eb1d1" />
+<img width="865" height="865" alt="image" src="/assets/images/external/lora-flood-03-pcb-placement-2792f5b1.png" />
 
 
 - **Enclosure outer diameter**: 50mm  
 - Due to **waterproof design**, the internal space is quite limited.  
 - The other side must accommodate a **coin cell battery**, therefore **only single-sided component placement** is allowed.
 
-<img width="865" height="387" alt="image" src="https://github.com/user-attachments/assets/1c9cb851-eec5-4830-bec4-10eb3cfd03ce" />
+<img width="865" height="387" alt="image" src="/assets/images/external/lora-flood-03-pcb-placement-1c9cb851.png" />
 
 
 ---
@@ -48,7 +48,7 @@ We are using an **existing enclosure** for a **shell-fit PCBA design**.
 2. Open the drawing with **CAD software** (AutoCAD, DraftSight, etc.).
 3. Carefully study the drawing and identify **keep-out areas** (regions where components are prohibited).
 
-<img width="865" height="387" alt="image" src="https://github.com/user-attachments/assets/6feef31d-7b9c-4055-b614-352d97d44a24" />
+<img width="865" height="387" alt="image" src="/assets/images/external/lora-flood-03-pcb-placement-6feef31d.png" />
 
 ---
 
@@ -60,11 +60,11 @@ We are using an **existing enclosure** for a **shell-fit PCBA design**.
    - Select the prepared dimension file and import it.
 3. After import, delete all unnecessary graphics and layers.
 4. Keep only the final **PCBA board outline** on the **Edge.Cuts** layer.
-<img width="865" height="410" alt="image" src="https://github.com/user-attachments/assets/ecd63b86-9d9b-4efe-9c7f-7e4409be6a5c" />
+<img width="865" height="410" alt="image" src="/assets/images/external/lora-flood-03-pcb-placement-ecd63b86.png" />
 
-<img width="865" height="836" alt="image" src="https://github.com/user-attachments/assets/13059c20-76e2-44f2-878a-c27b6d902fe5" />
+<img width="865" height="836" alt="image" src="/assets/images/external/lora-flood-03-pcb-placement-13059c20.png" />
 
-<img width="865" height="836" alt="image" src="https://github.com/user-attachments/assets/603b8dd0-53d1-443f-b349-3c6de6ce4355" />
+<img width="865" height="836" alt="image" src="/assets/images/external/lora-flood-03-pcb-placement-603b8dd0.png" />
 
 
 ---
@@ -80,7 +80,7 @@ The layout is relatively simple due to single-sided constraints. Follow these ru
 - Pay special attention to **height restrictions** — check component height in limited clearance areas.
 - Reserve enough space for the **coin cell battery** on the opposite side.
 
-<img width="865" height="836" alt="image" src="https://github.com/user-attachments/assets/9fa70d05-08aa-490f-a0a6-9b8eb97dff7a" />
+<img width="865" height="836" alt="image" src="/assets/images/external/lora-flood-03-pcb-placement-9fa70d05.png" />
 
 ---
 
@@ -91,7 +91,7 @@ After completing the layout and assigning 3D models in KiCad:
 - Verify clearance with the enclosure and coin cell battery.
 - Ensure no component interference with the waterproof shell.
 
-<img width="865" height="502" alt="image" src="https://github.com/user-attachments/assets/98c9fb77-86b1-4bb7-8a64-c3c2716cfd56" />
+<img width="865" height="502" alt="image" src="/assets/images/external/lora-flood-03-pcb-placement-98c9fb77.png" />
 
 
 ---
@@ -122,9 +122,9 @@ After completing the layout and assigning 3D models in KiCad:
 
 我们采用一款**现有外壳**，进行**适配外壳的 PCBA 设计**。
 
-<img width="865" height="865" alt="image" src="https://github.com/user-attachments/assets/7fd44c42-342c-415a-82e0-c59b88a45fc5" />
+<img width="865" height="865" alt="image" src="/assets/images/external/lora-flood-03-pcb-placement-7fd44c42.png" />
 
-<img width="865" height="865" alt="image" src="https://github.com/user-attachments/assets/2792f5b1-dbf3-45db-8062-b95e570eb1d1" />
+<img width="865" height="865" alt="image" src="/assets/images/external/lora-flood-03-pcb-placement-2792f5b1.png" />
 
 
 
@@ -132,7 +132,7 @@ After completing the layout and assigning 3D models in KiCad:
 - 由于采用**防水设计**，内部空间相当有限。  
 - 另一面必须容纳**纽扣电池**，因此**只允许单面贴装元件**。
 
-<img width="865" height="387" alt="image" src="https://github.com/user-attachments/assets/1c9cb851-eec5-4830-bec4-10eb3cfd03ce" />
+<img width="865" height="387" alt="image" src="/assets/images/external/lora-flood-03-pcb-placement-1c9cb851.png" />
 
 
 
@@ -144,7 +144,7 @@ After completing the layout and assigning 3D models in KiCad:
 2. 用 **CAD 软件**（AutoCAD、DraftSight 等）打开图纸。
 3. 仔细研读图纸，识别**禁布区**（禁止放置元件的区域）。
 
-<img width="865" height="387" alt="image" src="https://github.com/user-attachments/assets/6feef31d-7b9c-4055-b614-352d97d44a24" />
+<img width="865" height="387" alt="image" src="/assets/images/external/lora-flood-03-pcb-placement-6feef31d.png" />
 
 ---
 
@@ -156,11 +156,11 @@ After completing the layout and assigning 3D models in KiCad:
    - 选择准备好的尺寸文件并导入。
 3. 导入后，删除所有多余的图形和图层。
 4. 只在 **Edge.Cuts** 层保留最终的 **PCBA 板框**。
-<img width="865" height="410" alt="image" src="https://github.com/user-attachments/assets/ecd63b86-9d9b-4efe-9c7f-7e4409be6a5c" />
+<img width="865" height="410" alt="image" src="/assets/images/external/lora-flood-03-pcb-placement-ecd63b86.png" />
 
-<img width="865" height="836" alt="image" src="https://github.com/user-attachments/assets/13059c20-76e2-44f2-878a-c27b6d902fe5" />
+<img width="865" height="836" alt="image" src="/assets/images/external/lora-flood-03-pcb-placement-13059c20.png" />
 
-<img width="865" height="836" alt="image" src="https://github.com/user-attachments/assets/603b8dd0-53d1-443f-b349-3c6de6ce4355" />
+<img width="865" height="836" alt="image" src="/assets/images/external/lora-flood-03-pcb-placement-603b8dd0.png" />
 
 
 ---
@@ -176,7 +176,7 @@ After completing the layout and assigning 3D models in KiCad:
 - 特别注意**高度限制**——在净空有限的区域核对元件高度。
 - 在另一面为**纽扣电池**预留足够空间。
 
-<img width="865" height="836" alt="image" src="https://github.com/user-attachments/assets/9fa70d05-08aa-490f-a0a6-9b8eb97dff7a" />
+<img width="865" height="836" alt="image" src="/assets/images/external/lora-flood-03-pcb-placement-9fa70d05.png" />
 
 ---
 
@@ -187,7 +187,7 @@ After completing the layout and assigning 3D models in KiCad:
 - 核对与外壳、纽扣电池之间的间隙。
 - 确保没有元件与防水外壳干涉。
 
-<img width="865" height="502" alt="image" src="https://github.com/user-attachments/assets/98c9fb77-86b1-4bb7-8a64-c3c2716cfd56" />
+<img width="865" height="502" alt="image" src="/assets/images/external/lora-flood-03-pcb-placement-98c9fb77.png" />
 
 
 ---

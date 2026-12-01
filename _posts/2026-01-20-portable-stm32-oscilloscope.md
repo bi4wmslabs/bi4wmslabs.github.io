@@ -16,12 +16,12 @@ image: /assets/img/scope.png
 
 <span class="bi-lang-mark" data-lang="en" hidden></span>
 
-[![Watch Demo Video](https://img.youtube.com/vi/id5blkNelKI/0.jpg)](https://youtube.com/shorts/id5blkNelKI?feature=share)
+[![Watch Demo Video](/assets/images/external/youtube-id5blkNelKI.jpg)](https://youtube.com/shorts/id5blkNelKI?feature=share)
 <!-- jump to YouTube video -->
 
 🎥 **PCBA and 3D printed case:**  
 
-<img width="865" height="525" alt="image" src="https://github.com/user-attachments/assets/3460a333-18ea-4a40-83d8-9b5ba97710c1" />
+<img width="865" height="525" alt="image" src="/assets/images/external/portable-stm32-oscilloscope-3460a333.png" />
 
 
 There is a very popular multifunction oscilloscope project on GitHub that uses an STM32 development board. With just a few Dupont wires and a USB cable, it can be turned into a versatile instrument featuring:
@@ -70,7 +70,7 @@ To address this, I designed a **custom hardware solution**, including:
 
 The design is based on the widely used **STM32F103C8T6**, which is also used in my integrated SimpleFOC project.
 
-<img width="865" height="678" alt="image" src="https://github.com/user-attachments/assets/8dbbecd9-b8bc-4e10-bd33-0a7c74f64e74" />
+<img width="865" height="678" alt="image" src="/assets/images/external/portable-stm32-oscilloscope-8dbbecd9.png" />
 
 
 The firmware implementation is relatively straightforward, mainly leveraging:
@@ -95,7 +95,7 @@ Following the original Blue Pill (STM32F103C8T6) design:
 ## Schematic Design
 
 
-<img width="865" height="389" alt="image" src="https://github.com/user-attachments/assets/e5579fe0-bba7-4044-9bb5-61fa7ddb4872" />
+<img width="865" height="389" alt="image" src="/assets/images/external/portable-stm32-oscilloscope-e5579fe0.png" />
 
 
 The schematic is built around a **minimal STM32F103C8T6 system**, with all required pins broken out for easy access.
@@ -105,10 +105,10 @@ The schematic is built around a **minimal STM32F103C8T6 system**, with all requi
 ## PCB Design
 
 TOP
-<img width="865" height="463" alt="image" src="https://github.com/user-attachments/assets/c3e18c2e-faf8-4114-9b92-cd86b9d05395" />
+<img width="865" height="463" alt="image" src="/assets/images/external/portable-stm32-oscilloscope-c3e18c2e.png" />
 
 BOTTOM
-<img width="865" height="487" alt="image" src="https://github.com/user-attachments/assets/aff6289c-b6e4-4a65-9df3-5f93b2997624" />
+<img width="865" height="487" alt="image" src="/assets/images/external/portable-stm32-oscilloscope-aff6289c.png" />
 
 
 Given the simplicity of the circuit, a **2-layer PCB** is sufficient.
@@ -120,7 +120,7 @@ Given the simplicity of the circuit, a **2-layer PCB** is sufficient.
 
 ## 3D PCBA
 
-<img width="865" height="511" alt="image" src="https://github.com/user-attachments/assets/ea99b211-2c13-4fe9-be2a-ab02f43b39eb" />
+<img width="865" height="511" alt="image" src="/assets/images/external/portable-stm32-oscilloscope-ea99b211.png" />
 
 
 A full 3D model of the assembled PCB was created to verify mechanical compatibility with the enclosure.
@@ -131,14 +131,14 @@ A full 3D model of the assembled PCB was created to verify mechanical compatibil
 
 An interactive BOM was generated to simplify assembly and component identification.
 
-<img width="865" height="435" alt="image" src="https://github.com/user-attachments/assets/18130ce8-4cd8-431c-8838-310886c864f2" />
+<img width="865" height="435" alt="image" src="/assets/images/external/portable-stm32-oscilloscope-18130ce8.png" />
 
 
 ---
 
 ## Enclosure & Silkscreen
 
-<img width="865" height="525" alt="image" src="https://github.com/user-attachments/assets/7a69e99d-6866-4e45-983d-0319e45c82a9" />
+<img width="865" height="525" alt="image" src="/assets/images/external/portable-stm32-oscilloscope-7a69e99d.png" />
 
 
 The enclosure and silkscreen graphics were designed using **JLCEDA**:
@@ -151,7 +151,7 @@ The enclosure and silkscreen graphics were designed using **JLCEDA**:
 
 ## Usage
 
-<img width="865" height="384" alt="image" src="https://github.com/user-attachments/assets/b90b4563-8e21-49cd-aec7-b642a0042b74" />
+<img width="865" height="384" alt="image" src="/assets/images/external/portable-stm32-oscilloscope-b90b4563.png" />
 
 
 The device connects directly to a PC via a **USB Type-C cable**.
@@ -208,11 +208,11 @@ It demonstrates how open-source projects can be extended with custom hardware to
 
 <span class="bi-lang-mark" data-lang="zh" hidden></span>
 
-[![观看演示视频](https://img.youtube.com/vi/id5blkNelKI/0.jpg)](https://youtube.com/shorts/id5blkNelKI?feature=share)
+[![观看演示视频](/assets/images/external/youtube-id5blkNelKI.jpg)](https://youtube.com/shorts/id5blkNelKI?feature=share)
 
 🎥 **PCBA 与 3D 打印外壳：**  
 
-<img width="865" height="525" alt="image" src="https://github.com/user-attachments/assets/3460a333-18ea-4a40-83d8-9b5ba97710c1" />
+<img width="865" height="525" alt="image" src="/assets/images/external/portable-stm32-oscilloscope-3460a333.png" />
 
 
 
@@ -262,7 +262,7 @@ GitHub 上有一个非常受欢迎的多功能示波器项目，基于 STM32 开
 
 设计基于应用广泛的 **STM32F103C8T6**，我的一体化 SimpleFOC 项目用的也是这款芯片。
 
-<img width="865" height="678" alt="image" src="https://github.com/user-attachments/assets/8dbbecd9-b8bc-4e10-bd33-0a7c74f64e74" />
+<img width="865" height="678" alt="image" src="/assets/images/external/portable-stm32-oscilloscope-8dbbecd9.png" />
 
 
 
@@ -288,7 +288,7 @@ GitHub 上有一个非常受欢迎的多功能示波器项目，基于 STM32 开
 ## 原理图设计
 
 
-<img width="865" height="389" alt="image" src="https://github.com/user-attachments/assets/e5579fe0-bba7-4044-9bb5-61fa7ddb4872" />
+<img width="865" height="389" alt="image" src="/assets/images/external/portable-stm32-oscilloscope-e5579fe0.png" />
 
 
 原理图围绕 **STM32F103C8T6 最小系统**构建，所需引脚全部引出，方便接线。
@@ -298,10 +298,10 @@ GitHub 上有一个非常受欢迎的多功能示波器项目，基于 STM32 开
 ## PCB 设计
 
 顶层
-<img width="865" height="463" alt="image" src="https://github.com/user-attachments/assets/c3e18c2e-faf8-4114-9b92-cd86b9d05395" />
+<img width="865" height="463" alt="image" src="/assets/images/external/portable-stm32-oscilloscope-c3e18c2e.png" />
 
 底层
-<img width="865" height="487" alt="image" src="https://github.com/user-attachments/assets/aff6289c-b6e4-4a65-9df3-5f93b2997624" />
+<img width="865" height="487" alt="image" src="/assets/images/external/portable-stm32-oscilloscope-aff6289c.png" />
 
 
 电路比较简单，用 **2 层 PCB** 就够了。
@@ -313,7 +313,7 @@ GitHub 上有一个非常受欢迎的多功能示波器项目，基于 STM32 开
 
 ## 3D PCBA
 
-<img width="865" height="511" alt="image" src="https://github.com/user-attachments/assets/ea99b211-2c13-4fe9-be2a-ab02f43b39eb" />
+<img width="865" height="511" alt="image" src="/assets/images/external/portable-stm32-oscilloscope-ea99b211.png" />
 
 
 我建立了贴装完成后的完整 3D 模型，用来核对与外壳的机械配合。
@@ -324,7 +324,7 @@ GitHub 上有一个非常受欢迎的多功能示波器项目，基于 STM32 开
 
 生成了交互式 BOM，方便焊接装配和识别元件。
 
-<img width="865" height="435" alt="image" src="https://github.com/user-attachments/assets/18130ce8-4cd8-431c-8838-310886c864f2" />
+<img width="865" height="435" alt="image" src="/assets/images/external/portable-stm32-oscilloscope-18130ce8.png" />
 
 
 
@@ -332,7 +332,7 @@ GitHub 上有一个非常受欢迎的多功能示波器项目，基于 STM32 开
 
 ## 外壳与丝印
 
-<img width="865" height="525" alt="image" src="https://github.com/user-attachments/assets/7a69e99d-6866-4e45-983d-0319e45c82a9" />
+<img width="865" height="525" alt="image" src="/assets/images/external/portable-stm32-oscilloscope-7a69e99d.png" />
 
 
 外壳和丝印图案用 **JLCEDA** 设计：
@@ -345,7 +345,7 @@ GitHub 上有一个非常受欢迎的多功能示波器项目，基于 STM32 开
 
 ## 使用方法
 
-<img width="865" height="384" alt="image" src="https://github.com/user-attachments/assets/b90b4563-8e21-49cd-aec7-b642a0042b74" />
+<img width="865" height="384" alt="image" src="/assets/images/external/portable-stm32-oscilloscope-b90b4563.png" />
 
 
 设备通过一根 **USB Type-C 线**直接连到电脑。

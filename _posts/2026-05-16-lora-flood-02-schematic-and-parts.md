@@ -56,7 +56,7 @@ In this guide, we share the full hardware design using the simplest electrode re
 
 This minimal system keeps the design compact and low-cost while maintaining flexibility.
 
-<img width="865" height="629" alt="image" src="https://github.com/user-attachments/assets/f2a94e45-2176-47e7-b2b5-6ee8f2dc63e1" />
+<img width="865" height="629" alt="image" src="/assets/images/external/lora-flood-02-schematic-and-parts-f2a94e45.png" />
 
 
 ---
@@ -64,7 +64,7 @@ This minimal system keeps the design compact and low-cost while maintaining flex
 ## LoRa RF Module Circuit
 
 We chose the **SX1278** over LLCC68 for superior Arduino library support and easier development.
-<img width="865" height="370" alt="image" src="https://github.com/user-attachments/assets/c7dd21da-c110-4ad0-9f75-29ef482d3a7a" />
+<img width="865" height="370" alt="image" src="/assets/images/external/lora-flood-02-schematic-and-parts-c7dd21da.png" />
 
 
 **Main Features**:
@@ -78,7 +78,7 @@ We chose the **SX1278** over LLCC68 for superior Arduino library support and eas
 ## Water Immersion Detection Circuit (Electrode Resistance Method)
 
 **Principle**: When water bridges the electrodes, it creates a conductive path that triggers the detection signal.
-<img width="865" height="629" alt="image" src="https://github.com/user-attachments/assets/1d6991c1-60fc-4172-aa31-05820c4838b6" />
+<img width="865" height="629" alt="image" src="/assets/images/external/lora-flood-02-schematic-and-parts-1d6991c1.png" />
 
 
 ### Circuit Design
@@ -96,7 +96,7 @@ This design is extremely simple, reliable, and consumes almost no power when dry
 
 For environments where electrode corrosion or false positives from minerals might be an issue, we pre-reserved a **capacitive sensing** path.
 
-<img width="865" height="398" alt="image" src="https://github.com/user-attachments/assets/f59623e4-063e-45d9-ba68-acddd7b6c607" />
+<img width="865" height="398" alt="image" src="/assets/images/external/lora-flood-02-schematic-and-parts-f59623e4.png" />
 
 
 **Principle**: Water’s dielectric constant (~80× higher than air) significantly changes the capacitance between two electrodes.
@@ -116,7 +116,7 @@ This section remains unpopulated by default but gives the hardware future-proofi
 **Battery**: CR2450 3V coin cell.  
 **Challenge**: LoRa transmission can cause high current peaks that may trigger brown-out resets.
 
-<img width="865" height="351" alt="image" src="https://github.com/user-attachments/assets/ee5b42b9-5bad-40fe-95a9-f726c515fffa" />
+<img width="865" height="351" alt="image" src="/assets/images/external/lora-flood-02-schematic-and-parts-ee5b42b9.png" />
 
 
 **Solution**:
@@ -180,7 +180,7 @@ PCB layout
 
 该最小系统在保持灵活性的同时，让设计紧凑且低成本。
 
-<img width="865" height="629" alt="image" src="https://github.com/user-attachments/assets/f2a94e45-2176-47e7-b2b5-6ee8f2dc63e1" />
+<img width="865" height="629" alt="image" src="/assets/images/external/lora-flood-02-schematic-and-parts-f2a94e45.png" />
 
 
 ---
@@ -188,7 +188,7 @@ PCB layout
 ## LoRa RF 模块电路
 
 相比 LLCC68，我们选择 **SX1278**，因为它有更优的 Arduino 库支持、开发更简便。
-<img width="865" height="370" alt="image" src="https://github.com/user-attachments/assets/c7dd21da-c110-4ad0-9f75-29ef482d3a7a" />
+<img width="865" height="370" alt="image" src="/assets/images/external/lora-flood-02-schematic-and-parts-c7dd21da.png" />
 
 
 **主要特性**：
@@ -202,7 +202,7 @@ PCB layout
 ## 水浸检测电路（电极电阻法）
 
 **原理**：当水桥接两个电极时，会形成导电通路，从而触发检测信号。
-<img width="865" height="629" alt="image" src="https://github.com/user-attachments/assets/1d6991c1-60fc-4172-aa31-05820c4838b6" />
+<img width="865" height="629" alt="image" src="/assets/images/external/lora-flood-02-schematic-and-parts-1d6991c1.png" />
 
 
 ### 电路设计
@@ -220,7 +220,7 @@ PCB layout
 
 对于可能存在电极腐蚀或矿物质引起误报的环境，我们预先预留了一条**电容式检测**通路。
 
-<img width="865" height="398" alt="image" src="https://github.com/user-attachments/assets/f59623e4-063e-45d9-ba68-acddd7b6c607" />
+<img width="865" height="398" alt="image" src="/assets/images/external/lora-flood-02-schematic-and-parts-f59623e4.png" />
 
 
 **原理**：水的介电常数（约为空气的 80 倍）会显著改变两个电极之间的电容。
@@ -240,7 +240,7 @@ PCB layout
 **电池**：CR2450 3V 纽扣电池。  
 **难点**：LoRa 发射会产生较高的电流峰值，可能触发欠压复位。
 
-<img width="865" height="351" alt="image" src="https://github.com/user-attachments/assets/ee5b42b9-5bad-40fe-95a9-f726c515fffa" />
+<img width="865" height="351" alt="image" src="/assets/images/external/lora-flood-02-schematic-and-parts-ee5b42b9.png" />
 
 
 **解决方案**：

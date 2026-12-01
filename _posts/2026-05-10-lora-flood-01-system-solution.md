@@ -45,24 +45,24 @@ After evaluation, the **LoRa system solution** is the most suitable choice.
 - **Water Detection**: Adopt the proven resistance-based detection method, with special attention to electrode anti-corrosion design.
 
 I have become proficient with KiCad recently. After selecting a suitable off-the-shelf enclosure, I completed the PCB layout design to fit inside the shell.
-<img width="864" height="598" alt="image" src="https://github.com/user-attachments/assets/22104844-4a88-4dfb-a1c1-d4c084b22d4c" />
+<img width="864" height="598" alt="image" src="/assets/images/external/lora-flood-01-system-solution-22104844.png" />
 
 
 **3D PCBA Appearance**
 
-<img width="864" height="533" alt="image" src="https://github.com/user-attachments/assets/c23b50c9-2547-41a9-93eb-cfb0a381cdaf" />
+<img width="864" height="533" alt="image" src="/assets/images/external/lora-flood-01-system-solution-c23b50c9.png" />
 
 
 I then fed the 3D PCBA images, enclosure photos, and key product information into an AI tool to generate a promotional color flyer for the node device.
 
-<img width="864" height="577" alt="image" src="https://github.com/user-attachments/assets/fb5f49f0-4823-4daa-a1d1-7cbe2426670d" />
+<img width="864" height="577" alt="image" src="/assets/images/external/lora-flood-01-system-solution-fb5f49f0.png" />
 
 
 **System Platform Architecture**
 
 The platform adopts a **LoRa Gateway + PC Platform** solution. The LoRa gateway communicates with the PC system via wired or wireless networks. I also used AI to generate the overall system design block diagram.
 
-<img width="865" height="475" alt="image" src="https://github.com/user-attachments/assets/374e7bd4-8abd-4917-b71a-9fe77a28c630" />
+<img width="865" height="475" alt="image" src="/assets/images/external/lora-flood-01-system-solution-374e7bd4.png" />
 
 ---
 
@@ -104,24 +104,24 @@ The platform adopts a **LoRa Gateway + PC Platform** solution. The LoRa gateway 
 - **水浸检测**：采用经过验证的基于电阻的检测方法，并特别注意电极防腐蚀设计。
 
 最近我已熟练掌握了 KiCad。在选定一款合适的现成外壳后，我完成了适配该外壳内部空间的 PCB 布局设计。
-<img width="864" height="598" alt="image" src="https://github.com/user-attachments/assets/22104844-4a88-4dfb-a1c1-d4c084b22d4c" />
+<img width="864" height="598" alt="image" src="/assets/images/external/lora-flood-01-system-solution-22104844.png" />
 
 
 **3D PCBA 外观**
 
-<img width="864" height="533" alt="image" src="https://github.com/user-attachments/assets/c23b50c9-2547-41a9-93eb-cfb0a381cdaf" />
+<img width="864" height="533" alt="image" src="/assets/images/external/lora-flood-01-system-solution-c23b50c9.png" />
 
 
 随后，我把 3D PCBA 图片、外壳照片和关键产品信息输入 AI 工具，生成了节点设备的宣传彩页。
 
-<img width="864" height="577" alt="image" src="https://github.com/user-attachments/assets/fb5f49f0-4823-4daa-a1d1-7cbe2426670d" />
+<img width="864" height="577" alt="image" src="/assets/images/external/lora-flood-01-system-solution-fb5f49f0.png" />
 
 
 **系统平台架构**
 
 平台采用 **LoRa 网关 + PC 平台**方案。LoRa 网关通过有线或无线网络与 PC 系统通信。我还借助 AI 生成了整体系统设计框图。
 
-<img width="865" height="475" alt="image" src="https://github.com/user-attachments/assets/374e7bd4-8abd-4917-b71a-9fe77a28c630" />
+<img width="865" height="475" alt="image" src="/assets/images/external/lora-flood-01-system-solution-374e7bd4.png" />
 
 ---
 

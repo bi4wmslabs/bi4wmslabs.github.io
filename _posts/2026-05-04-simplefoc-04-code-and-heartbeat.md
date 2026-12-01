@@ -189,7 +189,7 @@ After completing the modifications, upload the code and test it using serial com
 ### Adding a Heartbeat Indicator
 
 When designing hardware circuits, in addition to the power supply indicator LED, a **heartbeat indicator LED** is typically added to indicate that the software system is running normally. This design is no exception.
-<img width="661" height="336" alt="image" src="https://github.com/user-attachments/assets/ae1b7cf8-474b-45d1-b82a-d7af8815fd00" />
+<img width="661" height="336" alt="image" src="/assets/images/external/simplefoc-04-code-and-heartbeat-ae1b7cf8.png" />
 
 
 Most beginner Arduino projects use `delay()` to blink an LED. However, when using the **FOC (Field Oriented Control)** vector control algorithm for the motor, using `delay()` becomes very inappropriate. Using Arduino’s FreeRTOS would also consume too many system resources.
@@ -421,7 +421,7 @@ void LEDblink()
 ### 添加心跳指示灯
 
 设计硬件电路时，除电源指示灯外，通常还会加一颗 **心跳指示灯**，用来表明软件系统运行正常。本设计也不例外。
-<img width="661" height="336" alt="image" src="https://github.com/user-attachments/assets/ae1b7cf8-474b-45d1-b82a-d7af8815fd00" />
+<img width="661" height="336" alt="image" src="/assets/images/external/simplefoc-04-code-and-heartbeat-ae1b7cf8.png" />
 
 
 多数 Arduino 入门项目用 `delay()` 来让 LED 闪烁。但在电机使用 **FOC（磁场定向控制）** 矢量控制算法时，用 `delay()` 就非常不合适了；而采用 Arduino 的 FreeRTOS 又会占用过多系统资源。

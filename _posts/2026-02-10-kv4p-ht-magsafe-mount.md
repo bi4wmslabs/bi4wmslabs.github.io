@@ -21,7 +21,7 @@ All design files can be found in my github
 [KV4P-HT-MagSafe](https://github.com/bi4wms/kv4p-ht-MagSafe)
 
 
-<img width="877" height="671" alt="image" src="https://github.com/user-attachments/assets/fdcfdee2-3ad9-4425-a999-20da6b311bc2" />
+<img width="877" height="671" alt="image" src="/assets/images/external/kv4p-ht-magsafe-mount-fdcfdee2.png" />
 
 ## What is KV4P HT?
 
@@ -42,16 +42,16 @@ Quick attach/detach
 
 Although KV4P-HT does not yet support iOS, many modern Android phones now feature MagSafe-like magnetic attachment. Designing a magnetic version of KV4P-HT would make it much more convenient to attach and detach on the go. Inspired by the sleek MagSafe case from the Meshmastic project, I decided to create my own magnetic enclosure.
 
-<img width="865" height="662" alt="image" src="https://github.com/user-attachments/assets/4723d463-9355-406a-aece-3809a6acef4c" />
+<img width="865" height="662" alt="image" src="/assets/images/external/kv4p-ht-magsafe-mount-4723d463.png" />
 
 
 Additionally, I found the official KiCad project could be improved in terms of style, organization, and standardization. Therefore, I am refactoring and optimizing it.
 
-<img width="865" height="581" alt="image" src="https://github.com/user-attachments/assets/a79f3f93-f570-49f7-b00f-d13aab5a4a55" />
+<img width="865" height="581" alt="image" src="/assets/images/external/kv4p-ht-magsafe-mount-a79f3f93.png" />
 
-<img width="1089" height="649" alt="image" src="https://github.com/user-attachments/assets/814df652-de5c-4904-8342-60dc8563e53b" />
+<img width="1089" height="649" alt="image" src="/assets/images/external/kv4p-ht-magsafe-mount-814df652.png" />
 
-<img width="1124" height="603" alt="image" src="https://github.com/user-attachments/assets/c9d55291-d3e8-403d-b93a-479452ba2d3e" />
+<img width="1124" height="603" alt="image" src="/assets/images/external/kv4p-ht-magsafe-mount-c9d55291.png" />
 
 
 ## Materials and Tools Needed
@@ -72,7 +72,7 @@ Tools (soldering iron, etc.)
 2. The enclosure design is too thick. I plan to switch to a sandwich-style SMA connector to reduce thickness.
 3. The 3D model lacks a dedicated slot for the ferrite bead, causing it to protrude significantly and affecting the overall appearance.
 
-[![Watch the video](https://img.youtube.com/vi/y1fTFUp0ZME/0.jpg)](https://youtube.com/shorts/y1fTFUp0ZME)
+[![Watch the video](/assets/images/external/youtube-y1fTFUp0ZME.jpg)](https://youtube.com/shorts/y1fTFUp0ZME)
 
 ## Common Issues and Fixes
 
@@ -104,7 +104,7 @@ Great DIY project
 [KV4P-HT-MagSafe](https://github.com/bi4wms/kv4p-ht-MagSafe)
 
 
-<img width="877" height="671" alt="image" src="https://github.com/user-attachments/assets/fdcfdee2-3ad9-4425-a999-20da6b311bc2" />
+<img width="877" height="671" alt="image" src="/assets/images/external/kv4p-ht-magsafe-mount-fdcfdee2.png" />
 
 ## 什么是 KV4P HT？
 
@@ -125,16 +125,16 @@ KV4P-HT 是目前最受欢迎的开源业余无线电项目之一。它能让你
 
 尽管 KV4P-HT 目前尚不支持 iOS，但许多现代 Android 手机已具备类 MagSafe 磁吸功能。设计磁吸版 KV4P-HT 会让外出时的安装与拆卸方便得多。受 Meshmastic 项目精致的 MagSafe 外壳启发，我决定做一个自己的磁吸外壳。
 
-<img width="865" height="662" alt="image" src="https://github.com/user-attachments/assets/4723d463-9355-406a-aece-3809a6acef4c" />
+<img width="865" height="662" alt="image" src="/assets/images/external/kv4p-ht-magsafe-mount-4723d463.png" />
 
 
 此外，我发现官方 KiCad 项目在风格、组织结构和规范性方面还有改进空间。因此，我正在对它进行重构和优化。
 
-<img width="865" height="581" alt="image" src="https://github.com/user-attachments/assets/a79f3f93-f570-49f7-b00f-d13aab5a4a55" />
+<img width="865" height="581" alt="image" src="/assets/images/external/kv4p-ht-magsafe-mount-a79f3f93.png" />
 
-<img width="1089" height="649" alt="image" src="https://github.com/user-attachments/assets/814df652-de5c-4904-8342-60dc8563e53b" />
+<img width="1089" height="649" alt="image" src="/assets/images/external/kv4p-ht-magsafe-mount-814df652.png" />
 
-<img width="1124" height="603" alt="image" src="https://github.com/user-attachments/assets/c9d55291-d3e8-403d-b93a-479452ba2d3e" />
+<img width="1124" height="603" alt="image" src="/assets/images/external/kv4p-ht-magsafe-mount-c9d55291.png" />
 
 
 ## 所需材料与工具
@@ -155,7 +155,7 @@ MagSafe 磁环
 2. 外壳设计偏厚。我计划改用夹层式 SMA 连接器以减小厚度。
 3. 3D 模型缺少磁珠的专用槽位，导致磁珠明显凸出，影响整体外观。
 
-[![观看视频](https://img.youtube.com/vi/y1fTFUp0ZME/0.jpg)](https://youtube.com/shorts/y1fTFUp0ZME)
+[![观看视频](/assets/images/external/youtube-y1fTFUp0ZME.jpg)](https://youtube.com/shorts/y1fTFUp0ZME)
 
 ## 常见问题与解决办法
 
