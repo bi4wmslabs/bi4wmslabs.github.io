@@ -102,6 +102,10 @@ I received the email notification that the boards had been assembled and shipped
 
 Now I just wait for the boards so I can debug them.
 
+## Prototyping Support
+
+This board was prototyped and assembled with support from JLCPCB. If you also want to prototype your own project, you can register with JLCPCB and place an order through this link: [https://jlcpcb.com/hk?from=BI4WMS](https://jlcpcb.com/hk?from=BI4WMS).
+
 *To be continued in the next part.*
 
 </div>
@@ -193,6 +197,10 @@ ADC7606C-18 这个芯片也太贵了，300 多。想办法从 ADI 申请了样�
 ![JLCPCB 发货通知邮件](/assets/images/oasis/02-jlcpcb-ship.png)
 
 坐等电路板调试。
+
+## 打样支持
+
+这块板子的打样与贴片由 JLCPCB 嘉立创提供支持。如果你也想给自己的项目打样，可以通过这个链接注册 JLCPCB 并下单：[https://jlcpcb.com/hk?from=BI4WMS](https://jlcpcb.com/hk?from=BI4WMS)。
 
 *未完，见下篇。*
 

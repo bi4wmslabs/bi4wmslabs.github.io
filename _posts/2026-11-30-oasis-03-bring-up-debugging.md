@@ -131,6 +131,10 @@ Troubleshooting isn't over at this point. The items to verify next:
 
 > Note: This section is a pending-verification checklist; verification results have not yet been filled in.
 
+## Prototyping Support
+
+This board was prototyped and assembled with support from JLCPCB. If you also want to prototype your own project, you can register with JLCPCB and place an order through this link: [https://jlcpcb.com/hk?from=BI4WMS](https://jlcpcb.com/hk?from=BI4WMS).
+
 </div>
 
 <div class="bi-lang-zh" markdown="1">
@@ -249,5 +253,9 @@ TF 卡已格式化为 exFAT。
 4. 若确认是自制 / 改版硬件，还要核对 SDMMC 四线、LED 和蜂鸣器引脚是否与 ERIS 固件的硬编码一致。
 
 > 备注：本节为待验证清单，验证结果尚未回填。
+
+## 打样支持
+
+这块板子的打样与贴片由 JLCPCB 嘉立创提供支持。如果你也想给自己的项目打样，可以通过这个链接注册 JLCPCB 并下单：[https://jlcpcb.com/hk?from=BI4WMS](https://jlcpcb.com/hk?from=BI4WMS)。
 
 </div>

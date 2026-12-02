@@ -133,6 +133,10 @@ At this point the functions that were blocked in part 3 are usable:
 
 Still open: a comparison against a standard signal source and a reference DAQ, plus the Wi-Fi mismatch above. This record stops there.
 
+## Prototyping Support
+
+This board was prototyped and assembled with support from JLCPCB. If you also want to prototype your own project, you can register with JLCPCB and place an order through this link: [https://jlcpcb.com/hk?from=BI4WMS](https://jlcpcb.com/hk?from=BI4WMS).
+
 *To be continued in the next part.*
 
 </div>
@@ -255,6 +259,10 @@ OASIS.Sample(1.0,1000,0,0,2026-12-01-22.06.42)
 - 设置设备信息 → 板名保持为 `BI4WMS-DAQ`。
 
 还没做完的，是用标准信号源和标准采集器做对比测试，以及上面那个 Wi-Fi 不一致。记录就停在这里。
+
+## 打样支持
+
+这块板子的打样与贴片由 JLCPCB 嘉立创提供支持。如果你也想给自己的项目打样，可以通过这个链接注册 JLCPCB 并下单：[https://jlcpcb.com/hk?from=BI4WMS](https://jlcpcb.com/hk?from=BI4WMS)。
 
 *未完，见下篇。*
 
