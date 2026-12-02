@@ -9,7 +9,7 @@ tags: [iepe, oasis, jlcpcb, revb]
 permalink: /posts/oasis-02-revb-preparation/
 series: "OASIS-8通道IEPE采集器复刻与改进"
 series_no: 2
-series_total: 3
+series_total: 4
 ---
 
 <span data-zh-title="OASIS-ERIS 八通道 IEPE 采集器 · 02 第二版准备中" hidden></span>
@@ -20,7 +20,7 @@ series_total: 3
 
 <div class="bi-series">
   <p class="bi-series-name">OASIS-ERIS 8-Channel IEPE DAQ · Replication &amp; Improvement</p>
-  <p class="bi-series-nav">Part 2 of 3 · <a href="/posts/oasis-01-project-intro/">← Previous</a> · <a href="/oasis-series/">Series index</a> · <a href="/projects/oasis-daq/">Project page</a> · <a href="/posts/oasis-03-bring-up-debugging/">Next →</a></p>
+  <p class="bi-series-nav">Part 2 of 4 · <a href="/posts/oasis-01-project-intro/">← Previous</a> · <a href="/oasis-series/">Series index</a> · <a href="/projects/oasis-daq/">Project page</a> · <a href="/posts/oasis-03-bring-up-debugging/">Next →</a></p>
 </div>
 
 > This is part 2 of the series. The previous post covered how this project came about and the thinking behind the derivative, ending with my failed attempt to hand-solder the ESP32-S3. This one is about some of the people and things I encountered while preparing the second version—sponsorship, cross-border emails, and the frustration of a tight budget.
@@ -112,7 +112,7 @@ Now I just wait for the boards so I can debug them.
 
 <div class="bi-series">
   <p class="bi-series-name">OASIS-8通道IEPE采集器复刻与改进</p>
-  <p class="bi-series-nav">第 2 篇 / 共 3 篇 · <a href="/posts/oasis-01-project-intro/">← 上一篇</a> · <a href="/oasis-series/">系列目录</a> · <a href="/projects/oasis-daq/">项目页</a> · <a href="/posts/oasis-03-bring-up-debugging/">下一篇 →</a></p>
+  <p class="bi-series-nav">第 2 篇 / 共 4 篇 · <a href="/posts/oasis-01-project-intro/">← 上一篇</a> · <a href="/oasis-series/">系列目录</a> · <a href="/projects/oasis-daq/">项目页</a> · <a href="/posts/oasis-03-bring-up-debugging/">下一篇 →</a></p>
 </div>
 
 > 这是系列的第 2 篇。上一篇讲了这个项目的缘起和改造思路，结尾停在 ESP32-S3 手工焊接翻车。这一篇讲第二版准备过程中遇到的一些人和事——有赞助，有跨国邮件，也有预算的无奈。

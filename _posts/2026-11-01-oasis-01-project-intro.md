@@ -9,7 +9,7 @@ tags: [iepe, oasis, esp32-s3, pcb]
 permalink: /posts/oasis-01-project-intro/
 series: "OASIS-8通道IEPE采集器复刻与改进"
 series_no: 1
-series_total: 3
+series_total: 4
 ---
 
 <span data-zh-title="OASIS-ERIS 八通道 IEPE 采集器 · 01 项目介绍" hidden></span>
@@ -20,7 +20,7 @@ series_total: 3
 
 <div class="bi-series">
   <p class="bi-series-name">OASIS-ERIS 8-Channel IEPE DAQ · Replication &amp; Improvement</p>
-  <p class="bi-series-nav">Part 1 of 3 · <a href="/oasis-series/">Series index</a> · <a href="/projects/oasis-daq/">Project page</a> · <a href="/posts/oasis-02-revb-preparation/">Next →</a></p>
+  <p class="bi-series-nav">Part 1 of 4 · <a href="/oasis-series/">Series index</a> · <a href="/projects/oasis-daq/">Project page</a> · <a href="/posts/oasis-02-revb-preparation/">Next →</a></p>
 </div>
 
 > This is Part 1 of the "OASIS-ERIS Eight-Channel IEPE Acquisition Board" series. These three posts document the complete journey of an acquisition board, from topic selection and board revisions to prototyping and debugging. This post covers the project's origins and the ideas behind the modified build; the second covers what happened while finding someone to assemble the board; and the third is the debugging log after getting the boards in hand.
@@ -75,7 +75,7 @@ So I'm planning to start over—the next version has to get the ESP32-S3 chip so
 
 <div class="bi-series">
   <p class="bi-series-name">OASIS-8通道IEPE采集器复刻与改进</p>
-  <p class="bi-series-nav">第 1 篇 / 共 3 篇 · <a href="/oasis-series/">系列目录</a> · <a href="/projects/oasis-daq/">项目页</a> · <a href="/posts/oasis-02-revb-preparation/">下一篇 →</a></p>
+  <p class="bi-series-nav">第 1 篇 / 共 4 篇 · <a href="/oasis-series/">系列目录</a> · <a href="/projects/oasis-daq/">项目页</a> · <a href="/posts/oasis-02-revb-preparation/">下一篇 →</a></p>
 </div>
 
 > 这是「OASIS-ERIS 八通道 IEPE 采集器」系列的第 1 篇。三篇记录一块采集板从选题、改版、打样到调试的完整过程：本篇讲项目缘起和改造思路，第二篇讲找人贴片过程中发生的一些事，第三篇是拿到板子之后的调试记录。

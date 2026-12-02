@@ -13,16 +13,17 @@ layout: single
 
 <div class="bi-series">
   <p class="bi-series-name">OASIS-ERIS 8-Channel IEPE DAQ</p>
-  <p class="bi-series-nav">Replication &amp; improvement · 3 parts · Part 1 published 2026-11-01 · <a href="/projects/oasis-daq/">Project page</a></p>
+  <p class="bi-series-nav">Replication &amp; improvement · 4 parts · Part 1 published 2026-11-01 · <a href="/projects/oasis-daq/">Project page</a></p>
 </div>
 
 ![OASIS eight-channel IEPE DAQ revB during power-up checks](/assets/images/oasis/03-power-check.png)
 
-This series follows one board from an open-source design to a modified, locally assembled build: why the project was chosen, what happened while preparing revision B, and what the bring-up looked like. It is written as a work log — the third part ends with an open question, not a neat conclusion.
+This series follows one board from an open-source design to a modified, locally assembled build: why the project was chosen, what happened while preparing revision B, what the bring-up looked like, and how the first functional checks went. It is written as a work log — the fourth part ends with two open checks, not a neat conclusion.
 
 1. **[Project Overview](/posts/oasis-01-project-intro/)** — the TUM original, its CC-BY 4.0 / MIT licences, the two directions for improvement, and a failed hand-soldering attempt. · 2026-11-01
 2. **[Preparing Revision B](/posts/oasis-02-revb-preparation/)** — a JLCPCB sponsorship, a reply from Oliver Zobel, hard budget choices, a footprint mismatch, and an AD7606C-18 sample. · 2026-11-18
-3. **[Bring-up and Debugging](/posts/oasis-03-bring-up-debugging/)** — power checks, WLED as a flashing smoke test, a silent USB-CDC console, and an exFAT requirement whose error message never reaches the host. · 2026-11-30 · *verification still in progress*
+3. **[Bring-up and Debugging](/posts/oasis-03-bring-up-debugging/)** — power checks, WLED as a flashing smoke test, a silent USB-CDC console, and an exFAT requirement whose error message never reaches the host. · 2026-11-30 · *verification continued in part 4*
+4. **[Connection Restored and Function Checks](/posts/oasis-04-connection-verification/)** — exFAT verified, eight-channel acquisition and USB mass storage working, board renamed to `BI4WMS-DAQ`, and a Wi-Fi log that disagrees with the visible hotspot list. · 2026-12-02
 
 The original project is [OASIS](https://gitlab.com/oasis-acquisition), *Open Acquisition System for IEPE Sensors*, from the Institute of Applied Mechanics at TU München (D. J. Rixen group; first author Oliver M. Zobel). Hardware is CC-BY 4.0 and software is MIT.
 
@@ -34,16 +35,17 @@ The original project is [OASIS](https://gitlab.com/oasis-acquisition), *Open Acq
 
 <div class="bi-series">
   <p class="bi-series-name">OASIS-8通道IEPE采集器复刻与改进</p>
-  <p class="bi-series-nav">复刻与改进记录 · 共 3 篇 · 首篇发布于 2026-11-01 · <a href="/projects/oasis-daq/">项目页</a></p>
+  <p class="bi-series-nav">复刻与改进记录 · 共 4 篇 · 首篇发布于 2026-11-01 · <a href="/projects/oasis-daq/">项目页</a></p>
 </div>
 
 ![OASIS 八通道 IEPE 采集器 revB 上电检查](/assets/images/oasis/03-power-check.png)
 
-这个系列记录一块采集板从开源设计到本地改造、贴片组装的全过程：为什么选这个项目、第二版准备期间发生了什么，以及拿到板子后的调试经过。它是一份工作日志——第三篇停在一个尚未验证的问题上，而不是漂亮的结论。
+这个系列记录一块采集板从开源设计到本地改造、贴片组装的全过程：为什么选这个项目、第二版准备期间发生了什么、拿到板子后的调试经过，以及第一轮功能验证的结果。它是一份工作日志——第四篇停在两个仍待核对的现象上，而不是漂亮的结论。
 
 1. **[项目介绍](/posts/oasis-01-project-intro/)** —— TUM 原项目、CC-BY 4.0 / MIT 许可组合、两个改进方向，以及一次手工焊接翻车。 · 2026-11-01
 2. **[第二版准备中](/posts/oasis-02-revb-preparation/)** —— 嘉立创赞助、Oliver Zobel 的回信、预算取舍、封装不匹配，以及一片 AD7606C-18 样片。 · 2026-11-18
-3. **[调试过程](/posts/oasis-03-bring-up-debugging/)** —— 电压检查、用 WLED 验证烧录链路、USB 串口静默，以及一条始终没送到主机的 exFAT 报错。 · 2026-11-30 · *验证仍在进行中*
+3. **[调试过程](/posts/oasis-03-bring-up-debugging/)** —— 电压检查、用 WLED 验证烧录链路、USB 串口静默，以及一条始终没送到主机的 exFAT 报错。 · 2026-11-30 · *验证在第 4 篇继续*
+4. **[连接恢复与功能验证](/posts/oasis-04-connection-verification/)** —— exFAT 验证通过、八通道采集与 U 盘落盘正常、板名改为 `BI4WMS-DAQ`，以及 Wi-Fi 日志与热点列表不一致。 · 2026-12-02
 
 原项目是慕尼黑工业大学应用力学教研室（D. J. Rixen 团队，论文一作 Oliver M. Zobel）的 [OASIS](https://gitlab.com/oasis-acquisition)（*Open Acquisition System for IEPE Sensors*）。硬件采用 CC-BY 4.0，软件采用 MIT 许可。
 
