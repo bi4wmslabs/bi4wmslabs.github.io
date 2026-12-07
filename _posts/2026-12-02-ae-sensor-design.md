@@ -1,6 +1,6 @@
 ---
-title: "AE Sensor Signal Chain: Parameters, Feeding and Filtering"
-title_zh: "带前置放大声发射传感器：参数、馈电与滤波设计记录"
+title: "Acoustic Emission Sensor Signal Chain Design"
+title_zh: "声发射传感器的链路设计"
 excerpt: "A GI35 40 kHz AE sensor with a built-in 40 dB preamp: what the datasheet actually says, why a constant-voltage preamp needs a feed inductor, and how the 20–60 kHz bandpass chain was sized."
 excerpt_zh: "GI35 内置 40 dB 前放的 40 kHz 声发射传感器：规格书里那些数到底指什么、恒压前放为什么要馈电电感，以及 20–60 kHz 带通链怎么定下来的。"
 date: 2026-12-02 09:00:00 +0800
@@ -10,7 +10,7 @@ permalink: /posts/ae-sensor-design/
 image: /assets/images/acoustics/gi35-calibration.png
 ---
 
-<span data-zh-title="带前置放大声发射传感器：参数、馈电与滤波设计记录" hidden></span>
+<span data-zh-title="声发射传感器的链路设计" hidden></span>
 
 <div class="bi-lang-en" markdown="1">
 
