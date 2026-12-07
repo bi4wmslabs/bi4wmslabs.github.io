@@ -3,7 +3,7 @@ title: "Acoustic Emission Sensor Signal Chain Design"
 title_zh: "声发射传感器的链路设计"
 excerpt: "A GI35 40 kHz AE sensor with a built-in 40 dB preamp: what the datasheet actually says, why a constant-voltage preamp needs a feed inductor, and how the 20–60 kHz bandpass chain was sized."
 excerpt_zh: "GI35 内置 40 dB 前放的 40 kHz 声发射传感器：规格书里那些数到底指什么、恒压前放为什么要馈电电感，以及 20–60 kHz 带通链怎么定下来的。"
-date: 2026-12-02 09:00:00 +0800
+date: 2026-12-07 09:00:00 +0800
 categories: [projects, acoustics]
 tags: [ae-sensor, iepe, analog, filter, gi35, ad4004, ad7606]
 permalink: /posts/ae-sensor-design/
@@ -16,7 +16,7 @@ image: /assets/images/acoustics/gi35-calibration.png
 
 <span class="bi-lang-mark" data-lang="en" hidden></span>
 
-> Design note, 2026-12-02. The part is a GI35 acoustic emission sensor with a built-in 40 dB preamp, 40 kHz resonance, 15–70 kHz range. This write-up covers the datasheet readings, the two-wire feeding question, gain sizing against ADC choices, and the 20–60 kHz bandpass chain. The numbers here come from the datasheet, the calibration certificate and a design calculation — not from a bench measurement of my own board.
+> Design note, 2026-12-07. The part is a GI35 acoustic emission sensor with a built-in 40 dB preamp, 40 kHz resonance, 15–70 kHz range. This write-up covers the datasheet readings, the two-wire feeding question, gain sizing against ADC choices, and the 20–60 kHz bandpass chain. The numbers here come from the datasheet, the calibration certificate and a design calculation — not from a bench measurement of my own board.
 
 ## 1. What the datasheet actually says
 
@@ -164,7 +164,7 @@ Verification: sweep 5 kHz to 100 kHz and check that 20 kHz and 60 kHz are within
 
 <span class="bi-lang-mark" data-lang="zh" hidden></span>
 
-> 设计记录，2026-12-02。对象是 GI35 声发射传感器，内置 40 dB 前放，谐振 40 kHz，频率范围 15–70 kHz。这篇把规格书怎么读、两线制馈电为什么要电感、增益按什么定，以及 20–60 kHz 带通链怎么算的整理在一起。数据来自规格书、校准证书和设计计算，不是我自己板子的实测。
+> 设计记录，2026-12-07。对象是 GI35 声发射传感器，内置 40 dB 前放，谐振 40 kHz，频率范围 15–70 kHz。这篇把规格书怎么读、两线制馈电为什么要电感、增益按什么定，以及 20–60 kHz 带通链怎么算的整理在一起。数据来自规格书、校准证书和设计计算，不是我自己板子的实测。
 
 ## 一、规格书里的几个数
 
