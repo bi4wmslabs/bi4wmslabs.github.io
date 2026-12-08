@@ -20,7 +20,7 @@ series_total: 6
 
 <div class="bi-series">
   <p class="bi-series-name">OASIS-ERIS 8-Channel IEPE DAQ · Replication &amp; Improvement</p>
-  <p class="bi-series-nav">Part 6 of 6 · <a href="/posts/oasis-05-wifi-http-to-tcp/">← Previous</a> · <a href="/oasis-series/">Series index</a> · <a href="/projects/oasis-daq/">Project page</a></p>
+  <p class="bi-series-nav">Part 6 of 6 · <a href="/posts/oasis-05-wifi-http-to-tcp/">← Previous</a> · <a href="/oasis-series/">Series index</a> · <a href="/projects/oasis-daq/">Project page</a> · <a href="https://github.com/bi4wmslabs/BI4WMS-DAQ" target="_blank" rel="noopener">Source ↗</a></p>
 </div>
 
 > Part 5 stopped at a failed TCP acquisition: Wi-Fi worked and HTTP download worked, but over TCP the host could only send an acquisition command and still got `Acquisition failed`. This part closes that out completely — not with a patch, but by making TCP reuse the entire serial command handler, so the host behaves identically over Wi-Fi and over a USB cable. Then acquisition parameters, the host board photo, the manual, the delivery bundle and the factory image are all wrapped up as V1.0.
@@ -111,6 +111,8 @@ Packaging hit one snag: the original build script aborted at "Building single-fi
 
 ## 6. Delivery Bundle: Manual, Sources and Factory Image
 
+Everything below is published at **[github.com/bi4wmslabs/BI4WMS-DAQ](https://github.com/bi4wmslabs/BI4WMS-DAQ)** — firmware source, host software source, the compiled `firmware.bin`, the factory flashing image and the manuals. The README uses the BI4WMS-DAQ board photo as its header; that repository is the canonical home for the release.
+
 A 13-chapter product and host manual (Markdown + Word) was written alongside, covering hardware interfaces, both connection modes, acquisition parameters, HTTP download, OTA upgrade, SCPI command reference, data formats and WAV conversion, and troubleshooting. Another conversion trap: angle-bracket text like `<device name>` and `<points>` was eaten by the XML parser as tags; rewriting those with plain wording cleared verification.
 
 The delivery folder ended up with firmware binary, bilingual host exe, product manual, source archives, factory package, release notes and an MD5 checksum table. The factory package uses the official layout: `bootloader@0x0`, `partition-table@0x8000`, `ota_data_initial@0xf000`, `app@0x20000`. The release notes describe two upgrade paths: use the full factory package for a blank board or recovery; for a board already running OASIS, copy `firmware.bin` to the root of an exFAT TF card, eject safely, and it upgrades by OTA on reboot.
@@ -144,7 +146,7 @@ This board was prototyped and assembled with support from JLCPCB. If you also wa
 
 <div class="bi-series">
   <p class="bi-series-name">OASIS-8通道IEPE采集器复刻与改进</p>
-  <p class="bi-series-nav">第 6 篇 / 共 6 篇 · <a href="/posts/oasis-05-wifi-http-to-tcp/">← 上一篇</a> · <a href="/oasis-series/">系列目录</a> · <a href="/projects/oasis-daq/">项目页</a></p>
+  <p class="bi-series-nav">第 6 篇 / 共 6 篇 · <a href="/posts/oasis-05-wifi-http-to-tcp/">← 上一篇</a> · <a href="/oasis-series/">系列目录</a> · <a href="/projects/oasis-daq/">项目页</a> · <a href="https://github.com/bi4wmslabs/BI4WMS-DAQ" target="_blank" rel="noopener">源码 ↗</a></p>
 </div>
 
 > 上一篇停在 TCP 采集失败：WiFi 通了、HTTP 下载正常，但上位机走 TCP 时只发得出采集命令，还报 `Acquisition failed`。这一篇把这件事彻底解决——不是打补丁，而是让 TCP 完整复用串口那套命令处理器，做到"上位机在 WiFi 下和插 USB 线一模一样"。然后把采集参数、上位机板图、使用手册、交付包、工厂烧录包一并收口，形成可以发布的 V1.0。
@@ -234,6 +236,8 @@ ACQ:SAMPLE:EVERY:10000.0,1000.0,1,1,1,1,1,1,1,1
 打包时踩了个坑：原打包脚本在 PyInstaller 向 stderr 写 INFO 时，被 PowerShell 的 `$ErrorActionPreference="Stop"` 当成错误中断，卡在"Building single-file exe"。绕过脚本、直接用命令行调用 PyInstaller 后成功。成品单文件 exe 105 MB，MD5 `62246cf9...`，内部板图已验证是替换后的新图。
 
 ## 六、配套交付：手册、源码、工厂烧录包
+
+下面这些交付物统一发布在 **[github.com/bi4wmslabs/BI4WMS-DAQ](https://github.com/bi4wmslabs/BI4WMS-DAQ)**：固件源码、上位机源码、编译好的 `firmware.bin`、工厂工具烧录镜像和使用手册。仓库 README 用 BI4WMS-DAQ 实物板图作封面，这个仓库就是本次发布的正式入口。
 
 一份 13 章的产品与上位机使用手册同步写好（Markdown + Word 两版），覆盖硬件接口、两种连接方式、采集参数、HTTP 下载、OTA 升级、SCPI 命令参考、数据格式与 WAV 转换、常见问题。交付目录包含固件 bin、双语上位机 exe、产品手册、源码压缩包、工厂烧录包、发布说明与 MD5 校验表。
 
