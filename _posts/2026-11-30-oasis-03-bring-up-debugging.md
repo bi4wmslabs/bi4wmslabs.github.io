@@ -9,7 +9,7 @@ tags: [iepe, oasis, exfat, esp-idf]
 permalink: /posts/oasis-03-bring-up-debugging/
 series: "OASIS-8通道IEPE采集器复刻与改进"
 series_no: 3
-series_total: 4
+series_total: 6
 ---
 
 <span data-zh-title="OASIS-ERIS 八通道 IEPE 采集器 · 03 调试过程" hidden></span>

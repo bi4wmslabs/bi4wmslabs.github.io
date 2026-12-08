@@ -9,7 +9,7 @@ tags: [iepe, oasis, esp32-s3, pcb]
 permalink: /posts/oasis-01-project-intro/
 series: "OASIS-8通道IEPE采集器复刻与改进"
 series_no: 1
-series_total: 4
+series_total: 6
 ---
 
 <span data-zh-title="OASIS-ERIS 八通道 IEPE 采集器 · 01 项目介绍" hidden></span>

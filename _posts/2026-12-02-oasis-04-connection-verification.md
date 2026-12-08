@@ -9,7 +9,7 @@ tags: [iepe, oasis, exfat, usb-msc, wifi]
 permalink: /posts/oasis-04-connection-verification/
 series: "OASIS-8通道IEPE采集器复刻与改进"
 series_no: 4
-series_total: 4
+series_total: 6
 ---
 
 <span data-zh-title="OASIS-ERIS 八通道 IEPE 采集器 · 04 连接恢复与功能验证" hidden></span>

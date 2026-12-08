@@ -9,7 +9,7 @@ tags: [iepe, oasis, jlcpcb, revb]
 permalink: /posts/oasis-02-revb-preparation/
 series: "OASIS-8通道IEPE采集器复刻与改进"
 series_no: 2
-series_total: 4
+series_total: 6
 ---
 
 <span data-zh-title="OASIS-ERIS 八通道 IEPE 采集器 · 02 第二版准备中" hidden></span>
