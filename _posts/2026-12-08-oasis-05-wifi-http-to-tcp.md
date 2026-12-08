@@ -1,5 +1,5 @@
 ---
-title: "OASIS-ERIS 八通道 IEPE 采集器 · 05 从找不到热点到 HTTP 下载成功，再到 TCP 采集失败"
+title: "OASIS-ERIS 8-Channel IEPE DAQ - Part 5: From Missing Hotspot to HTTP Download, and a TCP Failure"
 title_zh: "OASIS-ERIS 八通道 IEPE 采集器 · 05 从找不到热点到 HTTP 下载成功，再到 TCP 采集失败"
 excerpt: "The Wi-Fi hotspot that refused to appear, the HTTP server that rebooted the board on every browser visit, four screenshots that finally proved HTTP download worked — and the TCP acquisition failure that surfaced next."
 excerpt_zh: "找不到的热点、浏览器一访问就重启的 HTTP 服务、终于证明下载可用的四张截图，以及随后浮出的 TCP 采集失败。"

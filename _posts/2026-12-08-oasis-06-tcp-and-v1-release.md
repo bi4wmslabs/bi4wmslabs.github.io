@@ -1,5 +1,5 @@
 ---
-title: "OASIS-ERIS 八通道 IEPE 采集器 · 06 把 Wi-Fi 变成第二根串口，V1.0 固件与上位机发布"
+title: "OASIS-ERIS 8-Channel IEPE DAQ - Part 6: Wi-Fi as a Second Serial Port, and the V1.0 Release"
 title_zh: "OASIS-ERIS 八通道 IEPE 采集器 · 06 把 Wi-Fi 变成第二根串口，V1.0 固件与上位机发布"
 excerpt: "Making TCP fully reuse the serial command handler, parsing the EVERY acquisition parameters exactly, swapping in the real board photo, and packaging firmware, host software, manual and factory image as V1.0."
 excerpt_zh: "让 TCP 完整复用串口命令处理器、精确解析 EVERY 采集参数、换上真实电路板照片，并把固件、上位机、手册和工厂镜像打包成 V1.0。"
